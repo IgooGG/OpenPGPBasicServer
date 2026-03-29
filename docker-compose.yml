@@ -1,0 +1,12 @@
+services:
+  keyserver:
+    build: .
+    container_name: pgp-keyserver
+    ports:
+      - "11371:11371"
+    volumes:
+      - keydata:/keyring
+    restart: unless-stopped
+
+volumes:
+  keydata:
