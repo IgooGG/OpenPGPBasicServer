@@ -2,6 +2,8 @@
 
 A simple, self-hosted OpenPGP keyserver built with Python (Flask) and GPG, running in Docker. Designed for local network use.
 
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 ## Requirements
 
 - Docker Desktop
